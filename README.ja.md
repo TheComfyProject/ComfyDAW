@@ -6,6 +6,11 @@ ComfyDAW v1.0 は、TheComfyProject の単一HTMLブラウザDAWです。
 `ComfyDAW.html`（または `index.html`）をモダンブラウザで開くだけで
 作曲を始められます。ビルド作業もアカウントもサーバーも不要です。
 
+- **ブラウザで試す:** https://thecomfyproject.github.io/ComfyDAW/
+- **リポジトリ:** https://github.com/TheComfyProject/ComfyDAW
+
+![ComfyDAW](docs/screenshots/comfydaw.png)
+
 ## オフライン動作
 
 アプリは自己完結したHTMLファイル1つです。CDNからスクリプトやフォント、

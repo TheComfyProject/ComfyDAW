@@ -6,6 +6,11 @@ ComfyDAW v1.0 is a single-file browser DAW by TheComfyProject. Open
 `ComfyDAW.html` (or `index.html`) in a modern browser and start making music.
 There is no build step, no account, and no server.
 
+- **Try it in the browser:** https://thecomfyproject.github.io/ComfyDAW/
+- **Repository:** https://github.com/TheComfyProject/ComfyDAW
+
+![ComfyDAW](docs/screenshots/comfydaw.png)
+
 ## Offline
 
 The app is one self-contained HTML file. It loads no scripts, fonts, or
